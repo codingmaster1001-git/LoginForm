@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("background.png");
+}
+
+
+.login-card {
+    width: 380px;
+    padding: 44px;
+    background: #111827;
+    border-radius: 16px;
+    border: 1px solid #1f2933;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+
+.login-card h1 {
+    color: #f9fafb;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.subtitle {
+    margin-top: 6px;
+    margin-bottom: 32px;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.field {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.field input {
+    width: 100%;
+    padding: 14px 14px 14px 42px;
+    background: #020617;
+    border: 1px solid #1f2933;
+    border-radius: 10px;
+    color: #f9fafb;
+    font-size: 14px;
+    transition: border 0.2s, background 0.2s;
+}
+
+.field input::placeholder {
+    color: #6b7280;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background: #020617;
+}
+
+.field::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    width: 16px;
+    height: 16px;
+    transform: translateY(-50%);
+    opacity: 0.5;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.field.email::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%239ca3af'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M3 8l9 6 9-6M4 6h16a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z'/%3E%3C/svg%3E");
+}
+
+.field.password::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%239ca3af'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 11c1.657 0 3-1.343 3-3V6a3 3 0 10-6 0v2c0 1.657 1.343 3 3 3z'/%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 11h14v10H5z'/%3E%3C/svg%3E");
+}
+
+.login-card button {
+    margin-top: 14px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-card button:hover {
+    background: #1d4ed8;
+}
